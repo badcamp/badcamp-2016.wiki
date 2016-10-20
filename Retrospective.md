@@ -22,3 +22,5 @@
 * Submission
   * Set clear expectations that sessions are in-person and that we are not accepting remote sessions
   * Checkbox for "Can only attend Saturday" and "Can only attend Sunday"
+* Attendance
+  * Create a spreadsheet for each building listing all sessions and have volunteers count attendance about halfway in.
