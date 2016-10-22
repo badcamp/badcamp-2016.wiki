@@ -3,10 +3,12 @@
 * Signage
   * Need "blank" signs that can be customized the day of with a marker; have a logo with an empty box underneath.
   * Most Berkeley locations require signs to be mounted and not taped to the wall
+* Need stickers for the event
 
 # Badges
 
 * Labeled lanyards that make it clear who is opting out of photography
+* Need enough lanyards for registrations!
 
 # Volunteer
 
@@ -29,3 +31,10 @@
 * Attendance
   * Create a spreadsheet for each building listing all sessions and have volunteers count attendance about halfway in.
   * Actually record Attendance
+
+# Registration
+
+* Need formal system for tracking refunds vs t-shirts
+* Need upsell system for combining refund with better swag
+* Need formal policy for selling last year's swag
+* Make sure a dedicated POS device exists and is on premesis
