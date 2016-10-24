@@ -34,7 +34,8 @@
 
 # Registration
 
+* Need UNIFIED system for tracking refunds to prevent people getting refunds via email and in person
 * Need formal system for tracking refunds vs t-shirts
 * Need upsell system for combining refund with better swag
-* Need formal policy for selling last year's swag
+* Need formal policy and signage for selling last year's swag
 * Make sure a dedicated POS device exists and is on premesis
