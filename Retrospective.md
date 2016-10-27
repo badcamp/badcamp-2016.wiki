@@ -38,4 +38,8 @@
 * Need formal system for tracking refunds vs t-shirts
 * Need upsell system for combining refund with better swag
 * Need formal policy and signage for selling last year's swag
-* Make sure a dedicated POS device exists and is on premesis
+* Make sure a dedicated POS device exists and is on premises
+
+# Website
+
+* Ensure that Contact form sends notifications and those notifications are being monitored
